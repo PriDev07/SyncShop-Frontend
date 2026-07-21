@@ -2,7 +2,7 @@ import 'package:flutter/foundation.dart';
 
 class AppConstants {
   // Developer machine's LAN IP address
-  static const String developerMachineIp = "192.168.29.167";
+  static const String developerMachineIp = "54.169.48.4";
   static const String serverPort = "3000";
 
   // Using the LAN IP works for both physical devices and emulators,
